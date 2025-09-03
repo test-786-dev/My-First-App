@@ -2028,5 +2028,3 @@ This should address the Metro issue—proceed with the manual upgrade steps!
 
 
 
-Upgrade to SuperGrok
-Grok
